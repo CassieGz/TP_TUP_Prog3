@@ -6,7 +6,8 @@ section {
 
 .titulo-form {
   text-align: center;
-  padding: 15px;
+  font-size: large;
+  padding: 15px 60px;
 }
 
 .caja-form {
@@ -24,42 +25,62 @@ form {
   width: 100%;
   max-width: 500px;
   box-sizing: border-box;
+  box-shadow: 0 4px 20px rgba(155, 120, 220, 0.35);
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center;
-  gap: 2px;
+  /* align-items: center; */
+  gap: 3px;
   background-color: var(--t-color);
-  border-radius: 15px;
-  padding: 10px 25px;
+  border-radius: 25px;
+  padding: 20px 50px;
 }
 
 .titulo {
   text-align: center;
-  padding: 1px;
+  padding: 2px;
+  font-size: large;
+
 }
 
-form fieldset {
+fieldset {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   border: none;
   margin: 0;
-  padding: 0;
+  padding: 10px;
 }
 
-input,
+legend{
+  font-weight: 500;
+  padding: 5px 0px;
+  text-align: start;
+}
+
+.datosPersonales input{
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  outline: none;
+  margin-left: 2px;
+  width: 100%;
+  max-width: 100%;
+  align-self: flex-end;
+}
+
 label,
 select,
 textarea {
   border: none;
   border-radius: 8px;
-  padding: 8px;
+  padding: 5px 10px;
   outline: none;
   margin-left: 2px;
   width: 100%;
   max-width: 100%;
+  text-align: start;
 }
 
 textarea {

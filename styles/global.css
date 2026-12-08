@@ -3,7 +3,7 @@
   --s-color: #7fa9d3;
   --t-color: #dad3f1;
   --q-color: #e598aa;
-  --f-color: #2d3c5c;
+  --f-color: #3E6FA3;
 }
 
 body {
@@ -28,7 +28,7 @@ header {
 }
 
 .logo {
-  width: 150px;
+  width: 130px;
   padding-left: 15px;
 }
 
@@ -48,10 +48,11 @@ ul {
   list-style: none;
 }
 
-ul li a {
+ul a {
   color: var(--p-color);
+  font-size: medium;
   text-decoration: none;
-  /* font-weight:bold; */
+  font-weight:bold;
   transition: 0.3 linear;
 }
 
@@ -62,8 +63,9 @@ nav ul li a:hover {
 
 h1,
 h2 {
+  color: var(--f-color);
   text-align: center;
-  padding: 10px 15px;
+  padding: 5px 15px;
 }
 
 button {
@@ -82,36 +84,47 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 10px 0;
+  padding: 30px 0;
   background-color: var(--s-color);
 }
 
 footer ul {
   box-sizing: border-box;
   display: flex;
-  gap: 20px;
+  text-align: center;
+  gap: 15px;
 }
 
 footer ul li {
-  text-align: center;
   color: var(--p-color);
-}
-
-footer a {
-  color: var(--p-color);
-  /* font-weight: bold; */
-  text-decoration: none;
-  transition: 0.3 linear;
 }
 
 footer div {
-  padding-right: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 1;
   text-align: right;
   padding-right: 30px;
+  transition: 0.3 linear;
+}
+
+footer p{
+ color: var(--p-color);
+ margin: 2px;
+}
+
+footer div a {
+  color: var(--p-color);
+  text-decoration: none;
+}
+
+footer div a:first-child:hover {
+  text-decoration: underline;
 }
 
 footer div:last-child {
   color: var(--p-color);
+  font-weight: bold;
 }
 
 .icon-fb {
@@ -134,6 +147,7 @@ footer div:last-child {
 /*--------------------------media queries--------------------------*/
 
 @media (min-width: 300px) and (max-width: 767px) {
+
   header {
     display: flex;
     flex-direction: column;
@@ -155,27 +169,30 @@ footer div:last-child {
   }
 
   h2 {
-    font-size: medium;
+    font-size: large;
   }
 
   p {
-    font-size: small;
-    padding: 10px;
+    font-size: medium;
   }
 
-  footer {
+  footer ul {
     display: flex;
-    flex-direction: column;
-    gap: 5px;
+    flex-direction: row;
+    gap: 1;
     justify-content: center;
     align-items: center;
   }
 
-  footer ul {
-    padding-right: 20px;
+   footer div {
+    display: flex;
+    flex-direction: column;
+    gap: 1;
+    justify-content: center;
+    align-items: center;
   }
 
-  footer div {
-    padding-left: 30px;
+  footer div p{
+    margin: 0;
   }
 }

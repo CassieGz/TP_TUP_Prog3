@@ -1,5 +1,9 @@
 @import url(./global.css);
 
+main{
+  padding-bottom: 25px;
+}
+
 .busqueda {
   padding-right: 30px;
   display: inline;
@@ -80,11 +84,17 @@ article img {
   .cards {
     display: grid;
     grid-template-columns: auto;
+    padding: 0px 15px;
+  }
+
+  h2{
+    font-size: x-large;
   }
 
   article {
     width: 220px;
     height: 450px;
+    padding: 0px 15px;
   }
 
   article img {
@@ -93,5 +103,6 @@ article img {
 
   .busqueda {
     padding-left: 30px;
+    padding-bottom: 10px;
   }
 }
