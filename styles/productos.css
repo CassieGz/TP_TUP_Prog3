@@ -4,8 +4,13 @@ main{
   padding-bottom: 25px;
 }
 
+nav ul{
+  margin:0;
+  padding: 0;
+}
+
 .busqueda {
-  padding-right: 30px;
+  padding-right: 25px;
   display: inline;
   position: relative;
   box-sizing: border-box;
@@ -15,7 +20,7 @@ main{
   background-color: var(--t-color);
   border: none;
   border-radius: 10px;
-  padding: 5px 0;
+  padding: 5px 0.5px;
   padding-left: 10px;
 }
 
@@ -35,10 +40,10 @@ input:focus {
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 300px);
-  gap: 40px;
+  gap: 30px;
   justify-content: center;
   align-items: center;
-  padding: 25px 0;
+  padding: 40px 5px;
 }
 
 article {
@@ -46,11 +51,11 @@ article {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 2px;
-  width: 280px;
+  gap: 20px;
+  width: 250px;
   height: 450px;
   background-color: var(--t-color);
-  padding: 25px 10px;
+  padding: 30px 10px;
   border-radius: 5%;
   box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.3);
   transition: transform 0.3 linear;
@@ -64,12 +69,12 @@ article:hover {
 
 article p {
   text-align: center;
-  font-size: small;
+  font-size: medium;
   padding: 0 10px;
 }
 
 article b {
-  padding-bottom: 5px;
+  padding: 5px 0px;
 }
 
 article img {
@@ -81,12 +86,13 @@ article img {
 /*--------------------------media queries--------------------------*/
 
 @media (min-width: 300px) and (max-width: 767px) {
+  
+
   .cards {
     display: grid;
     grid-template-columns: auto;
-    padding: 0px 15px;
   }
-
+  
   h2{
     font-size: x-large;
   }
@@ -94,7 +100,16 @@ article img {
   article {
     width: 220px;
     height: 450px;
-    padding: 0px 15px;
+    padding: 10px 15px;
+  }
+
+  article h3{
+    padding:0;
+    margin:0;
+  }
+
+  article p{
+    font-size: small;
   }
 
   article img {
@@ -104,5 +119,19 @@ article img {
   .busqueda {
     padding-left: 30px;
     padding-bottom: 10px;
+  }
+}
+
+/*--------------------------pantalla grande --------------------------*/
+
+@media (min-width: 769px) {
+  .nav-tres > :first-child,
+  .nav-tres > :last-child {
+    flex: 1;
+  }
+
+  .nav-tres > :last-child {
+    display: flex;
+    justify-content: flex-end; /* buscador pegado a la derecha */
   }
 }

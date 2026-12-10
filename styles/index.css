@@ -1,3 +1,5 @@
+@import url(./global.css);
+
 .banner {
   display: flex;
   width: 100%;
@@ -49,10 +51,6 @@
   background-color: #25d366;
 }
 
-section {
-  padding-bottom: 40px;
-}
-
 .historia {
   display: flex;
   flex-direction: column;
@@ -61,13 +59,7 @@ section {
   gap: 20px;
 }
 
-section p, span {
-  text-align: center;
-  font-size: medium;
-  font-weight: 450;
-  margin: 0 auto;
-  padding: 10px 80px;
-}
+
 
 .gracias{
   font-size: large;
@@ -85,7 +77,7 @@ section p, span {
 @media (min-width: 300px) and (max-width: 767px) {
 
   h1{
-    padding-bottom: 15px;
+    padding-bottom: 10px 15px;
   }
 
   h2{
@@ -93,18 +85,13 @@ section p, span {
   }
 
   section{
-    padding: 10px 10px;
+    padding: 10px 0px;
   }
 
   .productos{
     padding: 25px;
   }
-
-  p{
-    padding: 10px 10px;
-  }
-
-
+  
   .perfil {
     width: 200px;
   }

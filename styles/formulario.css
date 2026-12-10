@@ -1,13 +1,9 @@
 @import url(./global.css);
 
-section {
-  padding: 25px 0;
-}
-
 .titulo-form {
   text-align: center;
   font-size: large;
-  padding: 15px 60px;
+  padding: 15px 80px;
 }
 
 .caja-form {
@@ -50,7 +46,8 @@ fieldset {
   align-items: center;
   border: none;
   margin: 0;
-  padding: 10px;
+  padding: 8px 5px;
+  text-align: start;
 }
 
 legend{
@@ -62,22 +59,30 @@ legend{
 .datosPersonales input{
   border: none;
   border-radius: 8px;
-  padding: 10px;
+  padding: 8px 10px;
   outline: none;
-  margin-left: 2px;
+  margin-left: 0px;
   width: 100%;
   max-width: 100%;
-  align-self: flex-end;
 }
 
-label,
-select,
-textarea {
+select{
+    border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  outline: none;
+  margin-left: 0px;
+  width: 100%;
+  max-width: 100%;
+  text-align: start;
+}
+
+label, textarea {
   border: none;
   border-radius: 8px;
   padding: 5px 10px;
   outline: none;
-  margin-left: 2px;
+  margin-left: 0px;
   width: 100%;
   max-width: 100%;
   text-align: start;
@@ -103,6 +108,15 @@ textarea:focus {
 /*--------------------------media queries--------------------------*/
 
 @media (min-width: 300px) and (max-width: 767px) {
+
+  form{
+    padding:10px 30px;
+  }
+
+  .titulo-form{
+    padding: 10px 30px;
+  }
+
   .caja-form {
     width: 100%;
     height: auto;

@@ -24,24 +24,27 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 10px 0;
+  padding: 10px 0px;
 }
 
 .logo {
-  width: 130px;
-  padding-left: 15px;
+  width: 120px;
+  padding:10px 25px;
 }
 
 nav {
   margin: 0;
+  padding: 10px 0px;
   box-sizing: border-box;
 }
 
 nav ul {
   display: flex;
   flex-direction: row;
-  gap: 25px;
-  padding-right: 30px;
+  align-items:start;
+  padding-right: 25px;
+  gap: 20px;
+  margin: 0;
 }
 
 ul {
@@ -56,7 +59,7 @@ ul a {
   transition: 0.3 linear;
 }
 
-nav ul li a:hover {
+nav a:hover {
   text-decoration: underline;
   color: var(--t-color);
 }
@@ -71,6 +74,7 @@ h2 {
 button {
   background: var(--q-color);
   color: var(--p-color);
+  font-size: medium;
   font-weight: bold;
   text-decoration: solid;
   border: none;
@@ -79,24 +83,36 @@ button {
   box-shadow: 0px 0px 4px rgb(0, 0, 0, 0.2);
 }
 
+main{
+  padding-bottom: 35px;
+  padding-top: 30px;
+}
+
+section p, span {
+  text-align: center;
+  font-size: medium;
+  font-weight: 450;
+  margin: 0 auto;
+  padding: 15px 80px;
+}
+
 footer {
   width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 30px 0;
+  gap: 5px;
+  padding: 10px 0px;
   background-color: var(--s-color);
 }
 
 footer ul {
+  color: var(--p-color);
   box-sizing: border-box;
   display: flex;
   text-align: center;
   gap: 15px;
-}
-
-footer ul li {
-  color: var(--p-color);
+  padding-left: 25px;
 }
 
 footer div {
@@ -104,13 +120,14 @@ footer div {
   flex-direction: column;
   gap: 1;
   text-align: right;
-  padding-right: 30px;
+  padding-right: 25px;
   transition: 0.3 linear;
 }
 
 footer p{
  color: var(--p-color);
- margin: 2px;
+ margin: 3px;
+ font-weight: bold;
 }
 
 footer div a {
@@ -119,16 +136,16 @@ footer div a {
 }
 
 footer div a:first-child:hover {
+  color: var(--f-color);
   text-decoration: underline;
 }
 
-footer div:last-child {
-  color: var(--p-color);
-  font-weight: bold;
-}
+/* footer div:last-child {
+para el 2do p
+} */
 
 .icon-fb {
-  width: 16px;
+  width: 15px;
 }
 
 .icon-fb:hover {
@@ -152,16 +169,20 @@ footer div:last-child {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2px;
+    padding: 10px;
+  }
+
+  .logo{
+    padding: 0;
   }
 
   nav ul {
     display: flex;
     flex-direction: column;
     gap: 2px;
-  }
-
-  nav ul li {
-    text-align: center;
   }
 
   h1 {
@@ -172,8 +193,10 @@ footer div:last-child {
     font-size: large;
   }
 
-  p {
+  section p {
     font-size: medium;
+    font-weight:400;
+    padding: 10px 45px;
   }
 
   footer ul {
@@ -193,6 +216,8 @@ footer div:last-child {
   }
 
   footer div p{
+    font-size: medium;
     margin: 0;
+    padding: 5px 10px;
   }
 }
