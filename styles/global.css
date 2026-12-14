@@ -25,6 +25,7 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 10px 0px;
+  box-sizing: border-box;
 }
 
 .logo {
@@ -102,7 +103,7 @@ footer {
   justify-content: space-between;
   align-items: center;
   gap: 5px;
-  padding: 10px 0px;
+  padding: 20px 0px;
   background-color: var(--s-color);
 }
 
